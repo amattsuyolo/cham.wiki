@@ -1,1 +1,1 @@
-[[wikipic/gini.jpg]]
+[[cham/wikipic/gini.jpg]]
