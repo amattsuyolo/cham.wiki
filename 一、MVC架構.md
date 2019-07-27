@@ -75,15 +75,15 @@ MVC開始(下列大量引述參考文章內容)
 *  我需要的'音樂'，不用自行'下載'，而是'KTV提供'給我
 *  我需要的'物件'，不用自行'建立'，而是'服務容器提供'給我
 
-參考程式碼:
+php參考程式碼:
 
 
-//低階模組### 
-`class LowLevelModule{
-       public function doSomeThing(){
-          echo "DO SOME THING";
-       }
-}`
+//低階模組
+`class LowLevelModule{`
+`       public function doSomeThing(){`
+ `         echo "DO SOME THING";`
+ `      }`
+`}`
 
 //高階模組### 
 `class HighLevelModule{
