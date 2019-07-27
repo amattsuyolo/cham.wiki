@@ -9,4 +9,6 @@
 
 並搭配本專案程式碼 路徑為cham/app/Http/Controllers/AuthController.php
 
-主要以 sendValidateMail (寄驗證簡訊) 方法做說明
+主要以 sendValidateSms (寄驗證簡訊) 方法做說明
+
+
