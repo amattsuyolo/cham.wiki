@@ -51,4 +51,4 @@ Service : 輔助 controller，處理商業邏輯，然後注入到 controller。
 Controller : 接收 HTTP request，調用其他 service。
 Presenter : 處理顯示邏輯，然後注入到 view。
 View : 使用 blade 將資料 binding 到 HTML。
-![](http://winelovers.tw/images/mvc.png)
+![](http://winelovers.tw/images/mvc.PNG)
