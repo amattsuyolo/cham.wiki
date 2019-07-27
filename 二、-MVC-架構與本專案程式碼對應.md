@@ -54,7 +54,7 @@ Method： relation 類的方法，比如使用 hasMany() 與 belongsTo()
         shuffle($garbled_array);
         // 亂碼產生
         $verify_code=$garbled_array[0].$garbled_array[1].$garbled_array[2].$garbled_array[3];        
-        // 簡訊內容 目前中文會變成 "問號"
+        // 簡訊內容
         $content="VerifyCode:"."\r\n".$verify_code;
         // 寄出簡訊並抓取回傳值
         $result=$this->smsService->sendSms($phone,$content);
@@ -72,4 +72,11 @@ Method： relation 類的方法，比如使用 hasMany() 與 belongsTo()
         }
     }
   
+可以清楚看出該方法須傳入使用者id與電話號碼
+
+成功驗證傳入值後，產生驗證碼並利用第三方服務(Nexmo)寄簡訊
+
+若簡訊成功寄出，則將產生驗證碼存入資料庫
+
+並回傳成功訊息
 
