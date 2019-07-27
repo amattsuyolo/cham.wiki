@@ -16,6 +16,7 @@ Service : 輔助 controller，處理商業邏輯，然後注入到 controller。
 
 本專案的寄驗證信         **用簡訊寄        EMAIL寄**
 
+
 故我們在 路徑auth\app\Services\Interfaces folder 底下建立 sendValidateCodeInterface.php
 
          <?php
@@ -27,3 +28,7 @@ Service : 輔助 controller，處理商業邏輯，然後注入到 controller。
           // 寄驗證信
           public function sendSms($address,$content);
          }
+
+回到路徑 auth\app\Services\SmsService.php
+
+![](http://winelovers.tw/images/smsnew.PNG)
