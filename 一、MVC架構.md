@@ -78,14 +78,14 @@ MVC開始(下列大量引述參考文章內容)
 參考程式碼:
 
 
-低階模組
+//低階模組### 
 `class LowLevelModule{
        public function doSomeThing(){
           echo "DO SOME THING";
        }
 }`
 
-//高階模組
+//高階模組### 
 `class HighLevelModule{
        private $lModule;
 
