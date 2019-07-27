@@ -1,4 +1,4 @@
-參考文章:
+### 參考文章:
 框架不應該有「MODELS」資料夾
 http://blog.turn.tw/?p=1541
 Laravel 的中大型專案架構:
@@ -10,7 +10,7 @@ https://www.kancloud.cn/curder/laravel/408485
 書(依賴注入部分) : 
 Laravel 5.7 實務專題範例教學：主流PHP開發框架入門
 
-前言
+### 前言
 
 自己開發php過程中從無框架開始，對於新手從第一行閱讀到最後一行便能理解專案某種程度是件非常美好的事，然而考量到程式碼的復用與維護容易
 ，或是潮潮的說為了符合:"物件導向程式設計基本原則 - SOLID"，大部分的網站專案都會走向所謂的MVC或更直白的說法:"多層次架構"，自己在走入
@@ -44,11 +44,11 @@ MVC開始(下列大量引述參考文章內容)
 **M幾乎是你的整個application。model 從原本代表資料庫，現在變成還要負擔商業邏輯與顯示邏輯，變得更糟糕了**
 
 自己在GOOGLE的結果汪洋中大量的搜尋，就自己的經驗感受下列參考(Laravel 的中大型專案架構:)會是一個相當優秀的架構:
+* Model(Entity) : 僅當成 Eloquent class。
+* Repository : 輔助 model，處理資料庫邏輯，然後注入到 service。
+* Service : 輔助 controller，處理商業邏輯，然後注入到 controller。
+* Controller : 接收 HTTP request，調用其他 service。
+* Presenter : 處理顯示邏輯，然後注入到 view。
+* View : 使用 blade 將資料 binding 到 HTML。
 
-Model(Entity) : 僅當成 Eloquent class。
-Repository : 輔助 model，處理資料庫邏輯，然後注入到 service。
-Service : 輔助 controller，處理商業邏輯，然後注入到 controller。
-Controller : 接收 HTTP request，調用其他 service。
-Presenter : 處理顯示邏輯，然後注入到 view。
-View : 使用 blade 將資料 binding 到 HTML。
 ![](http://winelovers.tw/images/mvc.PNG)
