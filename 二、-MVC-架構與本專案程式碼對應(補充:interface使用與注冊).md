@@ -37,6 +37,6 @@ Service : 輔助 controller，處理商業邏輯，然後注入到 controller。
 
 接下步驟由於使用interface 我們需要到路徑auth\app\Providers 找到AppServiceProvider.php 進行註冊
 
-![](http://winelovers.tw/images/serviceProvider.PNG)
+![](http://winelovers.tw/images/serviceprovider.PNG)
 
 大功告成，我們可以在專案任意注入 SmsService
