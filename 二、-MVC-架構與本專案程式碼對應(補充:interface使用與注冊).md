@@ -14,7 +14,7 @@ Service : 輔助 controller，處理商業邏輯，然後注入到 controller。
 
 飛行的行為                **鳥可以飛       飛機也可以飛**
 
-本專案的寄驗證信         ** 用簡訊寄        EMAIL寄**
+本專案的寄驗證信         **用簡訊寄        EMAIL寄**
 
 故我們在 路徑auth\app\Services\Interfaces folder 底下建立 sendValidateCodeInterface.php
 
