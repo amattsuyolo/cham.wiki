@@ -92,8 +92,10 @@ php參考程式碼:
      }
 
 `
-//高階模組### 
-`class HighLevelModule{
+//高階模組
+
+
+`class HighLevelModule{'
        private $lModule;
 
        public funcrion __construct(){
@@ -106,6 +108,7 @@ php參考程式碼:
 }`
 
 //容器
+
 `
 $a=new HighLevelModule();
 $a->doSomething();`
