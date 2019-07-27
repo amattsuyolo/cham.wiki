@@ -7,8 +7,7 @@
 * https://www.kancloud.cn/curder/laravel/408484
 * 如何使用 Service 模式 : 
 * https://www.kancloud.cn/curder/laravel/408485
-* 書(依賴注入部分) : 
-* Laravel 5.7 實務專題範例教學：主流PHP開發框架入門
+
 
 
 ### 前言
