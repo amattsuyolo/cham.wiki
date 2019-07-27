@@ -64,4 +64,15 @@ MVC開始(下列大量引述參考文章內容)
 以下是專案架構示意圖 可以直接參照程式碼
 ![](http://winelovers.tw/images/structure.PNG)
 
+結論與實作步驟### 
+本文談到的架構只是開始，你可以依照實際需求增加更多的目錄與 class，當你發現你的 MVC 違反 SOLID 原則時，就大膽的將 class 從 MVC 拆開重構，然後依照以下手法 :
+1. 建立新的 class 或 interface。
+1. 將相依物件依賴注入到 class。
+1. 在 class 內處理他的職責。
+1. 將 class 或 interface 注入到 controller 或 view。
+
+
+
+
+
 
