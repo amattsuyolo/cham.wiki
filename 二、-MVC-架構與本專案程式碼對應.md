@@ -85,3 +85,21 @@ Method： relation 類的方法，比如使用 hasMany() 與 belongsTo()
 為了能讓寄簡訊功能能輕易的給未來不同的class重複使用，故在Services folder建立 SmsService.php
 
 ![](http://winelovers.tw/images/sms.PNG)
+
+若有需要串接簡訊服務可參考下列文章
+
+https://github.com/Nexmo/nexmo-laravel
+
+https://blog.scottchayaa.com/post/2018/10/30/laravel-nexmo-sms/
+
+![](http://winelovers.tw/images/smsuse.PNG)
+
+將檔案建構完成後我們將其利用建構子入於authclass中
+
+未來情境:
+
+發現有間簡訊商B寄簡訊較便宜，但我們的金流、會員登入註冊流程、廣告的CLASS都有使用寄簡訊功能
+
+此時我們僅僅需要SERVICE中的SmsService 調整為能用簡訊商B寄信即可
+
+###  五、
