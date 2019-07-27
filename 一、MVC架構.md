@@ -53,3 +53,5 @@ MVC開始(下列大量引述參考文章內容)
 * View : 使用 blade 將資料 binding 到 HTML。
 
 ![](http://winelovers.tw/images/mvc.PNG)
+
+![](http://winelovers.tw/images/structure.PNG)
