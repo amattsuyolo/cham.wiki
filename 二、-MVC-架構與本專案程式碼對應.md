@@ -1,4 +1,9 @@
 ## 參考文章:
+* 如何使用 Service 模式
+* https://www.kancloud.cn/curder/laravel/408485 
+* 如何使用 Repository 模式
+* https://www.kancloud.cn/curder/laravel/408484
+
 
 ![](http://winelovers.tw/images/mvc.PNG)
 主題專注於前一章提到的下列三個部分做說明
