@@ -81,15 +81,15 @@ php參考程式碼:
 //低階模組
 
 `
- class LowLevelModule{
+     class LowLevelModule{
 
-      public function doSomeThing(){
+        public function doSomeThing(){
          
            echo "DO SOME THING";
        
            }
 
- }
+     }
 
 `
 //高階模組### 
