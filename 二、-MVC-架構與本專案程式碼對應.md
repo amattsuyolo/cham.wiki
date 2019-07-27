@@ -3,7 +3,7 @@
 ![](http://winelovers.tw/images/mvc.PNG)
 主題專注於前一章提到的下列三個部分做說明
 
-1. Repository : 輔助 model，處理資料庫邏輯，然後注入到 service。
+1. Repository : 輔助 model，處理資料庫邏輯，然後注入到service (或controller)。
 2. Service : 輔助 controller，處理商業邏輯，然後注入到 controller。
 3. Controller : 接收 HTTP request，調用其他 service。
 
@@ -96,10 +96,13 @@ https://blog.scottchayaa.com/post/2018/10/30/laravel-nexmo-sms/
 
 將檔案建構完成後我們將其利用建構子入於authclass中
 
-未來情境:
+### 未來情境:
 
 發現有間簡訊商B寄簡訊較便宜，但我們的金流、會員登入註冊流程、廣告的CLASS都有使用寄簡訊功能
 
 此時我們僅僅需要SERVICE中的SmsService 調整為能用簡訊商B寄信即可
 
-###  五、
+###  五、講述Repository (輔助 model，處理資料庫邏輯，然後注入到 controller或service。)
+為了要處理寄信成功後，更新資料表驗證碼的部分，我們在Repositories中新增了UserRepository.php
+
+![](http://winelovers.tw/images/userrepository.PNG)
