@@ -95,7 +95,7 @@ php參考程式碼:
 //高階模組
 
 
-`   class HighLevelModule{
+`    class HighLevelModule{`
       
       private $lModule;
 
@@ -111,10 +111,10 @@ php參考程式碼:
 
 //容器
 
-`
-  $a=new HighLevelModule();
 
-  $a->doSomething();`
+  `$a=new HighLevelModule();`
+
+   `$a->doSomething();`
 
 
 
