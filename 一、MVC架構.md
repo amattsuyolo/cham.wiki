@@ -36,7 +36,7 @@ MVC開始(下列大量引述參考文章內容)
 
 其中 1, 2 屬於商業邏輯，而 3, 4, 5 屬於顯示邏輯，若依照一般人對 MVC 的定義，model 是資料庫，而 view 又是 HTML，以上這些需求都不能寫在 model 與 view，只能勉強寫在 controller。
 
-初學者將大量程式寫在 controller，造成 controller 的肥大難以維護。
+初學者將大量程式寫在 controller，**造成 controller 的肥大**難以維護。
 既然如此改為以下架構如何?
 * V: 負責呈現UI
 * C: 負責接受request、請M處理、回傳response
