@@ -11,4 +11,65 @@
 
 主要以 sendValidateSms (寄驗證簡訊) 方法做說明
 
+![](http://winelovers.tw/images/structure.PNG)
+
+### 一、建立相對應的資料夾 Repositories、Services、Entity
+
+### 二、處理Entity(model)
+
+使用 Repository 模式之後，Model 僅僅當成 Eloquent Class 即可，不需要包含數據庫邏輯，僅保留如下部分：
+
+Property： 如 $table $fillable ..
+
+Mutator： 包括 mutator 與 accessor
+
+Method： relation 類的方法，比如使用 hasMany() 與 belongsTo()
+
+本專案將User.php 置於 Entity外，是由於使用passport 建置api的token機制，下圖是User的內容(
+可參照程式碼)，僅僅當成了Eloquent Class ， 除了User以外的表將放置於Entity folder
+
+![](http://winelovers.tw/images/user.PNG)
+
+### 三、開始著手看方法:
+               
+                /*
+        寄驗證信 
+        若成功寄出 更新user表驗證碼欄位
+     *  @param  json $user_id , $phone_number
+     *
+     *  @return [json]
+     *  
+    */ 
+    public function sendValidateSms(Request $request){
+        $request->validate([
+            'phone_number' => 'required',
+            'user_id' => 'required'
+        ]);
+        // 使用者id
+        $user_id=$request->user_id;
+        // 手機號碼
+        $phone=$request->phone_number;
+        // 亂碼表
+        $garbled_array=[0,1,2,3,4,5,6,7,8,9];
+        shuffle($garbled_array);
+        // 亂碼產生
+        $verify_code=$garbled_array[0].$garbled_array[1].$garbled_array[2].$garbled_array[3];        
+        // 簡訊內容 目前中文會變成 "問號"
+        $content="VerifyCode:"."\r\n".$verify_code;
+        // 寄出簡訊並抓取回傳值
+        $result=$this->smsService->sendSms($phone,$content);
+        if($result==0){
+            // 若成功，更新資料庫user verify欄位
+            $this->userRepository
+                ->verificationCodeUpdate($user_id,$verify_code);
+            return response()->json(
+                [
+                "message" => "Successfully send demo sms"
+                ], 200
+            );
+        }else{
+        // 錯誤重寄....
+        }
+    }
+  
 
