@@ -8,7 +8,7 @@ Service : 輔助 controller，處理商業邏輯，然後注入到 controller。
 
 在網路上搜尋到的文章SERVICE與REPOSITORY 應該使用INTERFACE
 
-不過由於基本上SQL不易遇到需要替換的情況，故我們利用現有的Service來舉例
+不過由於基本上資料庫不易遇到需要替換的情況，故我們利用現有的Service來舉例
 
 ### INTERFACE 經典使用情境為
 
@@ -32,3 +32,11 @@ Service : 輔助 controller，處理商業邏輯，然後注入到 controller。
 回到路徑 auth\app\Services\SmsService.php
 
 ![](http://winelovers.tw/images/smsnew.PNG)
+
+我們實作了sendValidateCodeInterface
+
+接下步驟由於使用interface 我們需要到路徑auth\app\Providers 找到AppServiceProvider.php 進行註冊
+
+![](http://winelovers.tw/images/serficeProvider.PNG)
+
+大功告成，我們可以在專案任意注入 SmsService
