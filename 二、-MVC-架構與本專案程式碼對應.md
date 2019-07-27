@@ -96,7 +96,15 @@ https://blog.scottchayaa.com/post/2018/10/30/laravel-nexmo-sms/
 
 將檔案建構完成後我們將其利用建構子入於authclass中
 
-### 未來情境:
+優點：
+
+將外部行為寫在 Service，解決了 Controller 代碼臃腫的問題。
+
+符合 SOLID 的單一職責原則： 外部行為寫在　Service ，沒寫在 Controller。
+
+符合 SOLID 的依賴反轉原則：Controller 並非直接相依於 Service，而是將 Service 依賴注入進 Controller。
+
+### 未來情境推演:
 
 發現有間簡訊商B寄簡訊較便宜，但我們的金流、會員登入註冊流程、廣告的CLASS都有使用寄簡訊功能
 
