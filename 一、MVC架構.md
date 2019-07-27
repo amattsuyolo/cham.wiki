@@ -53,5 +53,12 @@ MVC開始(下列大量引述參考文章內容)
 * View : 使用 blade 將資料 binding 到 HTML。
 
 ![](http://winelovers.tw/images/mvc.PNG)
+箭頭表示物件依賴注入的方向
+關於依賴注入，下文會簡短介紹
 
+我們可以發現 MVC 架構還在，由於 SOLID 的單一職責原則與依賴反轉原則 :
+* 我們將資料庫邏輯從 model 分離出來，由 repository 輔助 model，將 model 依賴注入進 repository。
+* 我們將商業邏輯從 controller 分離出來，由 service 輔助 controller，將 service 依賴注入進 controller。
+* 我們將顯示邏輯從 view 分離出來，由 presenter 輔助 view，將 presenter 依賴注入進 view。
+以下是專案架構示意圖 可以直接參照程式碼
 ![](http://winelovers.tw/images/structure.PNG)
