@@ -19,9 +19,9 @@ MVC開發後不久就對於MVC架構有著模糊與不對稱的感受，以下�
 MVC開始(下列大量引述參考文章內容)   
 首先得要了解MVC是三個極度不對稱的存在。
 
-V: 負責呈現UI
-C: 負責與 HTTP 溝通，調用 model 與 view。
-M: 負責資料庫
+* V: 負責呈現UI
+* C: 負責與 HTTP 溝通，調用 model 與 view。
+* M: 負責資料庫
 
 **C幾乎是你的整個application。**
 
@@ -37,10 +37,9 @@ M: 負責資料庫
 
 初學者將大量程式寫在 controller，造成 controller 的肥大難以維護。
 既然如此改為以下架構如何?
-
-V: 負責呈現UI
-C: 負責接受request、請M處理、回傳response
-M: 負責全部的business logic
+* V: 負責呈現UI
+* C: 負責接受request、請M處理、回傳response
+* M: 負責全部的business logic
 
 **M幾乎是你的整個application。model 從原本代表資料庫，現在變成還要負擔商業邏輯與顯示邏輯，變得更糟糕了**
 
