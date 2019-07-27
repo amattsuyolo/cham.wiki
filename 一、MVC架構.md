@@ -2,7 +2,7 @@
 * 框架不應該有「MODELS」資料夾
 * http://blog.turn.tw/?p=1541
 * Laravel 的中大型專案架構:
-* https://juejin.im/entry/58c602da128fe100603d7145
+* **https://juejin.im/entry/58c602da128fe100603d7145**
 * 如何使用 Repository 模式  :
 * https://www.kancloud.cn/curder/laravel/408484
 * 如何使用 Service 模式 : 
