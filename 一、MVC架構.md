@@ -54,7 +54,8 @@ MVC開始(下列大量引述參考文章內容)
 
 ![](http://winelovers.tw/images/mvc.PNG)
 箭頭表示物件依賴注入的方向
-關於依賴注入，第九章會簡短介紹
+關於依賴注入
+**第九章會做介紹**
 
 我們可以發現 MVC 架構還在，由於 SOLID 的單一職責原則與依賴反轉原則 :
 * 我們將資料庫邏輯從 model 分離出來，由 repository 輔助 model，將 model 依賴注入進 repository。
