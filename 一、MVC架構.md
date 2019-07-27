@@ -76,7 +76,7 @@ MVC開始(下列大量引述參考文章內容)
 *  我需要的'物件'，不用自行'建立'，而是'服務容器提供'給我
 
 參考程式碼:
-<?PHP
+
 
 低階模組
 `class LowLevelModule{
@@ -86,7 +86,7 @@ MVC開始(下列大量引述參考文章內容)
 }`
 
 //高階模組
-class HighLevelModule{
+`class HighLevelModule{
        private $lModule;
 
        public funcrion __construct(){
@@ -96,10 +96,10 @@ class HighLevelModule{
        public function doSomeThing(){
           $this->IModule->doSomethingElse();
        }
-}
+}`
 
 //容器
-
+`
 $a=new HighLevelModule();
 $a->doSomething();`
 
