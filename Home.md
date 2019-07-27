@@ -1,1 +1,1 @@
-[[cham/wikipic/gini.jpg]]
+[[https://raw.githubusercontent.com/wiki/amattsuyolo/cham/wikipic/gini.jpg]]
