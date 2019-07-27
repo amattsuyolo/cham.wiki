@@ -102,4 +102,5 @@ class HighLevelModule{
 //容器
 
 $a=new HighLevelModule();
-$a->doSomething();`
+$a->doSomething();
+`
