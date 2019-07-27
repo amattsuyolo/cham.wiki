@@ -94,7 +94,7 @@ https://blog.scottchayaa.com/post/2018/10/30/laravel-nexmo-sms/
 
 ![](http://winelovers.tw/images/smsuse.PNG)
 
-將檔案建構完成後我們將其利用建構子入於authclass中
+將檔案建構完成後我們將其利用建構子入於authcontroller中
 
 優點：
 
