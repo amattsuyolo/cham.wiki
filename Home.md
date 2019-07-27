@@ -1,2 +1,2 @@
 
-![image](https://github.com/amattsuyolo/cham/tree/master/images/gini.jpg)
+![](http://winelovers.tw/images/gini.jpg)
