@@ -95,8 +95,9 @@ php參考程式碼:
 //高階模組
 
 
-`class HighLevelModule{'
-       private $lModule;
+`   class HighLevelModule{
+      
+      private $lModule;
 
        public funcrion __construct(){
           $this->IModule= new LowLevelModule;
@@ -105,13 +106,15 @@ php參考程式碼:
        public function doSomeThing(){
           $this->IModule->doSomethingElse();
        }
-}`
+    }
+`
 
 //容器
 
 `
-$a=new HighLevelModule();
-$a->doSomething();`
+  $a=new HighLevelModule();
+
+  $a->doSomething();`
 
 
 
