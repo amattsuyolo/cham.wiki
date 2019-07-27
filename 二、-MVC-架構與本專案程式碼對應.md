@@ -32,7 +32,7 @@ Method： relation 類的方法，比如使用 hasMany() 與 belongsTo()
 
 ### 三、開始著手看方法:
                
-                /*
+     /*
         寄驗證信 
         若成功寄出 更新user表驗證碼欄位
      *  @param  json $user_id , $phone_number
