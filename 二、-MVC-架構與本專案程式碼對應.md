@@ -106,3 +106,24 @@ https://blog.scottchayaa.com/post/2018/10/30/laravel-nexmo-sms/
 為了要處理寄信成功後，更新資料表驗證碼的部分，我們在Repositories中新增了UserRepository.php
 
 ![](http://winelovers.tw/images/userrepository.PNG)
+
+可以看出我們將第二點的 Model 依賴注入到 Repository。
+
+![](http://winelovers.tw/images/update.PNG)
+
+上圖是更新驗證碼的內容
+
+優點:
+
+將數據庫邏輯寫在 Repository 裡，解決了 Controller 代碼臃腫的問題。
+
+符合 SOLID 的單一職責原則：數據庫邏輯寫在 Repository 裡，沒寫在 Controller 裡。
+
+符合 SOLID 的依賴反轉原則：Controller 並非直接相依與 Repositroy，而是將 Repository 依賴注入進 Controller。
+
+實際上建議 Repository 僅依賴注入進 Service，而不是直接注入在 Controller。
+
+是否該建立 Repository Interface？
+理論上使用依賴注入時，應該使用Interface ，不過Interface 目的在於更換數據庫，讓代碼達到開放封閉的要求，但是實際上要更改Reposiroty 的機會也不多，除非是從MySQL 更換到MongoDB，此時就應該建立Repository Interface。
+
+不過由於我們使用了依賴注入，將來要從Class 改成Interface 也很方便，只要在Constructor 的type hint 改成Interface 即可，維護成本很低，所以在此大可使用Repository Class 即可，不一定得用Interface而造成Over Design，等真正需要修改時，再重構Interface 即可。
