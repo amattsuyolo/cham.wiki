@@ -79,12 +79,19 @@ php參考程式碼:
 
 
 //低階模組
-`class LowLevelModule{`
-`       public function doSomeThing(){`
- `         echo "DO SOME THING";`
- `      }`
-`}`
 
+`
+class LowLevelModule{
+
+      public function doSomeThing(){
+         
+           echo "DO SOME THING";
+       
+           }
+
+}
+
+`
 //高階模組### 
 `class HighLevelModule{
        private $lModule;
