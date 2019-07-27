@@ -80,3 +80,8 @@ Method： relation 類的方法，比如使用 hasMany() 與 belongsTo()
 
 並回傳成功訊息
 
+### 四、講述Services (輔助 controller，處理商業邏輯，然後注入到 controller。)
+
+為了能讓寄簡訊功能能輕易的給未來不同的class重複使用，故在Services folder建立 SmsService.php
+
+![](http://winelovers.tw/images/sms.PNG)
