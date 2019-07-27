@@ -104,9 +104,12 @@ $a=new HighLevelModule();
 $a->doSomething();`
 
 
-`//低階模組
+`
+//低階模組
+
 class LowLevelModule{
        public function doSomeThing(){
           echo "DO SOME THING";
        }
-}`
+}
+`
