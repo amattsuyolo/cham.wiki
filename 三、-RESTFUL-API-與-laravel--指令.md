@@ -22,3 +22,5 @@ State Transfer:狀態變化。利用HTTP動詞
 laravel 指令 指令 php artisan meke:controller api/PostController --api
 
 https://laravel.com/docs/5.8/eloquent-resources
+
+API Resource 最大的优点是解耦了数据格式与业务代码的耦合，提高了代码的复用性和可维护性，更多功能可以参考官方文档，这些都只是带你入门，更多功能的使用和发掘，有赖你在实践中去探寻。
