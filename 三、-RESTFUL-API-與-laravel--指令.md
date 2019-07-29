@@ -74,5 +74,5 @@ https://laravel.com/docs/5.8/eloquent-resources
 API Resource 最大的優點是解耦了數據格式與業務代碼的耦合，提高了代碼的複用性和可維護性，更多功能可以參考官方文檔，這些都只是帶你入門，更多功能的使用和發掘，有賴你在實踐中去探尋。
 
 個人認為良好的應用RESPONSE即可，將回傳數據格式分離，對於不夠巨大的專案有點過度設計的味道
-
+https://laravel.com/docs/5.8/responses
 持續更新.........
