@@ -75,4 +75,6 @@ API Resource 最大的優點是解耦了數據格式與業務代碼的耦合，�
 
 個人認為良好的應用RESPONSE即可，將回傳數據格式分離，對於不夠巨大的專案有點過度設計的味道
 https://laravel.com/docs/5.8/responses
+
+
 持續更新.........
