@@ -69,6 +69,48 @@ localhost/watchrecord/batch     verb use delete
 
 laravel 指令 php artisan meke:controller api/PostController --api
 
+
+API Resource Routes
+When declaring resource routes that will be consumed by APIs, you will commonly want to exclude routes that present HTML templates such as create and edit. For convenience, you may use the apiResource method to automatically exclude these two routes:
+
+
+Actions Handled By Resource Controller
+                    
+API Resource Routes
+When declaring resource routes that will be consumed by APIs, you will commonly want to exclude routes that present HTML templates such as create and edit. For convenience, you may use the apiResource method to automatically exclude these two routes:
+
+
+Actions Handled By Resource Controller
+Verb	URI	Action	Route Name
+GET	/photos	index	photos.index
+
+POST	/photos	store	photos.store
+GET	/photos/{photo}	show	photos.show
+
+PUT/PATCH	/photos/{photo}	update	photos.update
+DELETE	/photos/{photo}	destroy	photos.destroy
+
+
+
+Route::resource('photos', 'PhotoController')->only([
+    'index', 'show'
+]);
+
+Route::resource('photos', 'PhotoController')->except([
+    'create', 'store', 'update', 'destroy'
+]);
+
+
+
+Route::resource('photos', 'PhotoController')->only([
+    'index', 'show'
+]);
+
+Route::resource('photos', 'PhotoController')->except([
+    'create', 'store', 'update', 'destroy'
+]);
+
+
 https://laravel.com/docs/5.8/eloquent-resources
 
 API Resource 最大的優點是解耦了數據格式與業務代碼的耦合，提高了代碼的複用性和可維護性，更多功能可以參考官方文檔，這些都只是帶你入門，更多功能的使用和發掘，有賴你在實踐中去探尋。
