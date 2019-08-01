@@ -82,6 +82,21 @@ localhost/watchrecord/batch     verb use delete
 
         laravel 指令 php artisan make:controller api/VideosController --api
 
+產生對應的路由名稱與方法如下
+
+Verb	URI	         Action	                   Route Name
+
+GET	/videos	          index	                  videos.index
+
+POST	/videos		  store	                   videos.store
+
+GET	 /videos/{video}	show	            videos.show
+
+PUT/PATCH /videos/{video}	update	           videos.update
+
+DELETE	/videos/{video}	        destroy	             videos.destroy
+
+
 
 API Resource Routes
 When declaring resource routes that will be consumed by APIs, you will commonly want to exclude routes that present HTML templates such as create and edit. For convenience, you may use the apiResource method to automatically exclude these two routes:
