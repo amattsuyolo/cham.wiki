@@ -117,12 +117,15 @@ localhost/watchrecord/batch     verb use delete
           'show', 'update', 'destroy'
       ]);
 
+## API Resource 
+
+當你在建立一個 API 時，可能會需要一個位於 Eloquent 模型和實際回傳給使用者的 JSON 回應之間的轉換層。Laravel 的資源類別可以讓你更直觀且容易的將你的模型和模型集合轉換成 JSON。
 
 https://laravel.com/docs/5.8/eloquent-resources
 
 API Resource 最大的優點是解耦了數據格式與業務代碼的耦合，提高了代碼的複用性和可維護性，更多功能可以參考官方文檔，這些都只是帶你入門，更多功能的使用和發掘，有賴你在實踐中去探尋。
 
-個人認為良好的應用RESPONSE即可解決大部分問題，將回傳數據格式分離，對於不夠巨大的專案有點過度設計的味道
+個人認為良好的應用response()->json(["msg"=>"success","data"=>["video_id"=>"2000121",.......])即可解決大部分問題，將回傳數據格式分離，對於不夠巨大的專案有點過度設計的味道
 https://laravel.com/docs/5.8/responses
 
 
