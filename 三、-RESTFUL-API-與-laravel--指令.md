@@ -108,17 +108,19 @@ API Resource Routes
 When declaring resource routes that will be consumed by APIs, you will commonly want to exclude routes that present HTML templates such as create and edit. For convenience, you may use the apiResource method to automatically exclude these two routes:
 
 
-Actions Handled By Resource Controller
-Verb	URI	Action	Route Name
-GET	/photos	index	photos.index
+              Actions Handled By Resource Controller
+              Verb	URI	Action	Route Name
+              GET	/photos	index	photos.index
 
-POST	/photos	store	photos.store
-GET	/photos/{photo}	show	photos.show
+              POST	/photos	store	photos.store
 
-PUT/PATCH	/photos/{photo}	update	photos.update
-DELETE	/photos/{photo}	destroy	photos.destroy
+              GET	/photos/{photo}	show	photos.show
 
+              PUT/PATCH	/photos/{photo}	update	photos.update
 
+              DELETE	/photos/{photo}	destroy	photos.destroy
+
+               
 
 Route::resource('photos', 'PhotoController')->only([
     'index', 'show'
