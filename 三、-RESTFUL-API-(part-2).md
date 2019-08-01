@@ -1,3 +1,20 @@
+### 參考文章 
+* [不是工程師] 休息(REST)式架構? 寧靜式(RESTful)的Web API是現在的潮流？
+* https://progressbar.tw/posts/53
+* 為什麼要用 RESTful
+* https://codertw.com/%E7%A8%8B%E5%BC%8F%E8%AA%9E%E8%A8%80/106509/
+* Laravel 建立 RESTful API
+* https://hackmd.io/@8irD0FCGSQqckvMnLpAmzw/Hk8QeMNLz?type=view
+* 簡明RESTful API設計要點
+* https://tw.twincl.com/programming/*641y
+
+
+* [本人畫的心智圖](https://coggle.it/diagram/XS8maKMV3RTl_Hv4/t/restful-api/8b448152fb53714a5d3cd33905ae97e647be4aff866dd8a74d5b05518edad47d)
+* https://coggle.it/diagram/XS8maKMV3RTl_Hv4/t/restful-api/8b448152fb53714a5d3cd33905ae97e647be4aff866dd8a74d5b05518edad47d
+
+心智圖內容將會不定期更新
+
+
 ## LARAVEL 相關輔助整理
 
 資源控制器
