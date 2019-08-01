@@ -78,7 +78,8 @@ localhost/watchrecord/batch     verb use delete
 4. 更新
 5. 刪除
 
-laravel 指令 php artisan make:controller api/VideosController --api
+可以下以下指令
+        laravel 指令 php artisan make:controller api/VideosController --api
 
 
 API Resource Routes
