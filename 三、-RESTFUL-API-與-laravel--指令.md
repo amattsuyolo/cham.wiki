@@ -63,7 +63,7 @@ State Transfer:狀態變化。利用HTTP動詞
 
 localhost/watchrecord/batch     verb use delete
 
-或遇到每日登入獎勵搭配連續五天登入獎勵 
+或遇到每日登入獎勵搭配連續五天登入獎勵規則 
 
 需要同時增加虛擬幣、更改領取狀態、判斷連續天數，此類複雜情形路由相對難以按造restful 風格設計:
 
@@ -82,41 +82,39 @@ localhost/watchrecord/batch     verb use delete
 
         laravel 指令 php artisan make:controller api/VideosController --api
 
+不需要自行註冊每一個路由
+
+只需要一行程式碼:
+
+        Route::resource("videos","api\VideosController");
+
 產生對應的路由名稱與方法如下
 
               Actions Handled By Resource Controller
 
               Verb	URI	Action	Route Name
 
-              GET	/photos	index	photos.index
+              GET	/videos	index	videos.index
 
-              POST	/photos	store	photos.store
+              POST	/videos	store	videos.store
 
-              GET	/photos/{photo}	show	photos.show
+              GET	/videos/{video}	show	videos.show
 
-              PUT/PATCH	/photos/{photo}	update	photos.update
+              PUT/PATCH	/videos/{video}	update	videos.update
 
-              DELETE	/photos/{photo}	destroy	photos.destroy
+              DELETE	/videos/{video}	destroy	videos.destroy
 
-               
+如果僅僅需要顯示所有與儲存功能，路由部分可以調整如下       
 
-Route::resource('photos', 'PhotoController')->only([
-    'index', 'show'
-]);
+      Route::resource('videos', 'VideosController')->only([
+          'index', 'store'
+      ]);
 
-Route::resource('photos', 'PhotoController')->except([
-    'create', 'store', 'update', 'destroy'
-]);
+或是
 
-
-
-Route::resource('photos', 'PhotoController')->only([
-    'index', 'show'
-]);
-
-Route::resource('photos', 'PhotoController')->except([
-    'create', 'store', 'update', 'destroy'
-]);
+      Route::resource('photos', 'PhotoController')->except([
+          'show', 'update', 'destroy'
+      ]);
 
 
 https://laravel.com/docs/5.8/eloquent-resources
