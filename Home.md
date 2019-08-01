@@ -10,9 +10,11 @@
 
 二、 MVC 架構與本專案程式碼對應(補充:interface使用與注冊)
 
-三、 RESTFUL API 
+三、 RESTFUL API & laravel (part1)
 
-四、 RESTFUL API 與 本專案程式碼對應
+三、 RESTFUL API  & laravel (part2)
+
+四、 blade 使用
 
 五、 影片網站資料表設計
 
@@ -23,4 +25,6 @@
 八、 第三方套件使用 與本專案程式碼對應
 
 九、 依賴注入
+
+十、 本專案API部分使用postman操作實際展示
 
