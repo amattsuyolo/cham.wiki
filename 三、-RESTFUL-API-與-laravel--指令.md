@@ -79,6 +79,7 @@ localhost/watchrecord/batch     verb use delete
 5. 刪除
 
 可以下以下指令
+
         laravel 指令 php artisan make:controller api/VideosController --api
 
 
