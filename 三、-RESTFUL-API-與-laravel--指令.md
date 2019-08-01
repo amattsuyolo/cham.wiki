@@ -69,7 +69,16 @@ localhost/watchrecord/batch     verb use delete
 
 ## LARAVEL 相關輔助整理
 
-laravel 指令 php artisan meke:controller api/PostController --api
+資源控制器
+
+當我們需要建立一個影片控制器，專門掌控影片的所有動作如 :
+1. 顯示所有
+2. 儲存
+3. 顯示單個
+4. 更新
+5. 刪除
+
+laravel 指令 php artisan make:controller api/VideosController --api
 
 
 API Resource Routes
